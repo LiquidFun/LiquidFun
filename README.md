@@ -33,11 +33,17 @@
     <img src="https://github.com/LiquidFun/LiquidFun/blob/main/LinguaCaelestia.png" style="height:120px">
   </a>
 
+  <a href="https://github.com/JuleEngel/CryFromHaumea" title="Cry from Haumea - Sci-fi side-scroller with focus on story | 2 Person Team in 48h Game-Jam">
+    <img src="https://github.com/LiquidFun/LiquidFun/blob/main/CryFromHaumea.png" style="height:120px">
+  </a>
+
   <a href="https://github.com/HephaistosForge/Chronominions" title="Chronominions - puzzle game with minions and shifting time | 6 Person Team in 48h Game-Jam">
     <img src="https://github.com/LiquidFun/LiquidFun/blob/main/Chronominions.png" style="height:120px">
   </a>
+<p align="center">
 
-  <a href="https://github.com/LiquidFun/GrandpasHillRacer" title="Grandpa's Hill Racer - Construct & Race | 2 Person Team in 48h Game-Jam">
+</p>
+  <a href="https://github.com/LiquidFun/Grandpas-Hill-Racer" title="Grandpa's Hill Racer - Construct & Race | 2 Person Team in 48h Game-Jam">
     <img src="https://github.com/LiquidFun/LiquidFun/blob/main/GrandpasHillRacer.png" style="height:120px">
   </a>
   <a href="https://play.google.com/store/apps/details?id=com.brutenis.jumpy&gl=US" title="Color Jumpy - Android Puzzle Platformer | Solo Project">
