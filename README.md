@@ -40,9 +40,12 @@
   <a href="https://github.com/HephaistosForge/Chronominions" title="Chronominions - puzzle game with minions and shifting time | 6 Person Team in 48h Game-Jam">
     <img src="https://github.com/LiquidFun/LiquidFun/blob/main/Chronominions.png" style="height:120px">
   </a>
-<p align="center">
-
 </p>
+
+<p align="center">
+  <a href="https://github.com/HephaistosForge/OceanDreamer" title="Ocean Dreamer - Survivor-like game with exponential upgrades for boat battles | 2 Person Team in 48h Game-Jam">
+    <img src="https://github.com/LiquidFun/LiquidFun/blob/main/OceanDreamer.png" style="height:120px">
+  </a>
   <a href="https://github.com/LiquidFun/Grandpas-Hill-Racer" title="Grandpa's Hill Racer - Construct & Race | 2 Person Team in 48h Game-Jam">
     <img src="https://github.com/LiquidFun/LiquidFun/blob/main/GrandpasHillRacer.png" style="height:120px">
   </a>
