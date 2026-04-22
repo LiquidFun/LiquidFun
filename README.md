@@ -1,13 +1,13 @@
 <h2 align="center">My Projects</h2>
 
 <p align="center">
-  <a href="https://github.com/LiquidFun/Airway/" title="Automatic Bronchus Classification | Bachelor Thesis">
+  <a href="https://github.com/LiquidFun/Airway/" title="Airway - Automatic bronchus classification in CT images | Bachelor Thesis">
     <img src="https://github.com/LiquidFun/LiquidFun/blob/main/Airway.png" style="height:150px">
   </a>
-  <a href="https://github.com/LiquidFun/Spine/" title="Spine Segmentation | Master Thesis">
+  <a href="https://github.com/LiquidFun/Spine/" title="Spine - Segmentation of the spine in small field-of-view MR images | Master Thesis">
     <img src="https://github.com/LiquidFun/LiquidFun/blob/main/Spine.png" style="height:150px">
   </a>
-  <a href="https://github.com/LiquidFun/BoppieEvolution/" title="Boppies - evolving creature simulation with neural networks">
+  <a href="https://github.com/LiquidFun/BoppieEvolution/" title="Boppie Evolution - evolving creature simulation with neural networks">
     <img src="https://github.com/LiquidFun/LiquidFun/blob/main/Boppies.png" style="height:150px">
   </a>
 </p>
