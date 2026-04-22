@@ -7,7 +7,7 @@
   <a href="https://github.com/LiquidFun/Spine/" title="Spine - Segmentation of the spine in small field-of-view MR images | Master Thesis">
     <img src="https://github.com/LiquidFun/LiquidFun/blob/main/Spine.png" style="height:150px">
   </a>
-  <a href="https://github.com/LiquidFun/BoppieEvolution/" title="Boppie Evolution - evolving creature simulation with neural networks">
+  <a href="https://github.com/LiquidFun/BoppieEvolution/" title="Boppie Evolution - evolving creature simulation with neural networks" data-play="https://brutenis.net/boppie-evolution/">
     <img src="https://github.com/LiquidFun/LiquidFun/blob/main/Boppies.png" style="height:150px">
   </a>
 </p>
@@ -25,25 +25,25 @@
 
 <p align="center">
 
-  <a href="https://github.com/LiquidFun/stack-em-up" title="Stack 'em Up - Difficult Puzzle Platformer | 2 Person Team in 7 day Game-Jam">
+  <a href="https://github.com/LiquidFun/stack-em-up" title="Stack 'em Up - Difficult Puzzle Platformer | 2 Person Team in 7 day Game-Jam"  data-play="https://brutenis.net/stack-em-up/">
     <img src="https://github.com/LiquidFun/LiquidFun/blob/main/StackEmUp.png" style="height:120px">
   </a>
 
-  <a href="https://github.com/HephaistosForge/LinguaCaelestia" title="Lingua Caelestia - typing game in space | 3 Person Team in 24h Game-Jam">
+  <a href="https://github.com/HephaistosForge/LinguaCaelestia" title="Lingua Caelestia - typing game in space | 3 Person Team in 24h Game-Jam"  data-play="https://brutenis.net/lingua-caelestia/">
     <img src="https://github.com/LiquidFun/LiquidFun/blob/main/LinguaCaelestia.png" style="height:120px">
   </a>
 
-  <a href="https://github.com/JuleEngel/CryFromHaumea" title="Cry from Haumea - Sci-fi side-scroller with focus on story | 2 Person Team in 48h Game-Jam">
+  <a href="https://github.com/JuleEngel/CryFromHaumea" title="Cry from Haumea - Sci-fi side-scroller with focus on story | 2 Person Team in 48h Game-Jam" data-play="https://brutenis.net/haumea/">
     <img src="https://github.com/LiquidFun/LiquidFun/blob/main/CryFromHaumea.png" style="height:120px">
   </a>
 
-  <a href="https://github.com/HephaistosForge/Chronominions" title="Chronominions - puzzle game with minions and shifting time | 6 Person Team in 48h Game-Jam">
+  <a href="https://github.com/HephaistosForge/Chronominions" title="Chronominions - puzzle game with minions and shifting time | 6 Person Team in 48h Game-Jam" data-play="https://brutenis.net/chronominions/">
     <img src="https://github.com/LiquidFun/LiquidFun/blob/main/Chronominions.png" style="height:120px">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/HephaistosForge/OceanDreamer" title="Ocean Dreamer - Survivor-like game with exponential upgrades for boat battles | 2 Person Team in 48h Game-Jam">
+  <a href="https://github.com/HephaistosForge/OceanDreamer" title="Ocean Dreamer - Survivor-like game with exponential upgrades for boat battles | 2 Person Team in 48h Game-Jam" data-play="https://brutenis.net/oceandreamer/">
     <img src="https://github.com/LiquidFun/LiquidFun/blob/main/OceanDreamer.png" style="height:120px">
   </a>
   <a href="https://github.com/LiquidFun/Grandpas-Hill-Racer" title="Grandpa's Hill Racer - Construct & Race | 2 Person Team in 48h Game-Jam">
@@ -52,7 +52,7 @@
   <a href="https://play.google.com/store/apps/details?id=com.brutenis.jumpy&gl=US" title="Color Jumpy - Android Puzzle Platformer | Solo Project">
     <img src="https://github.com/LiquidFun/LiquidFun/blob/main/ColorJumpy.png" style="height:120px">
   </a>
-  <a href="https://github.com/LiquidFun/Maerchentrubel" title="Maerchentrubel - 2D Exploration & Puzzle Game | 3 Person Team in 48h Game-Jam">
+  <a href="https://github.com/LiquidFun/Maerchentrubel" title="Maerchentrubel - 2D Exploration & Puzzle Game | 3 Person Team in 48h Game-Jam" data-play="https://brutenis.net/maerchentrubel/">
     <img src="https://github.com/LiquidFun/LiquidFun/blob/main/Märchentrubel.png" style="height:120px">
   </a>
 </p>
