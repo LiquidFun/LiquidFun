@@ -19,7 +19,7 @@
   <a href="https://github.com/LiquidFun/aoc_tiles/" title="aoc_tiles - advent of code tiles showing your progress">
     <img src="https://github.com/LiquidFun/LiquidFun/blob/main/AocTiles.png" style="height:120px">
   </a>
-  <a href="https://github.com/LiquidFun/chult-journal/" title="Oliver's Chult Journal - illustrated journal of a two-year D&D campaign">
+  <a href="https://brutenis.net/chult/" title="Oliver's Chult Journal - illustrated journal of a two-year D&D campaign" data-repo="LiquidFun/chult-journal">
     <img src="https://github.com/LiquidFun/LiquidFun/blob/main/ChultJournal.png" style="height:120px">
   </a>
 </p>
